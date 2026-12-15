@@ -3,125 +3,101 @@ draft = false
 date = 2026-12-15T20:00:00+01:00
 title = "Non-invasive shared brain matter"
 slug = "non-invasive-shared-brain-matter"
-description = "I want more brain. I think I can have some without opening my skull. The prospect thrills me, and for precisely the same reason it scares the hell out of me."
-summary = "I want more brain. I think a machine could spend all night extending the reach of a single word I already know."
+description = "A machine can extend the reach of human recall by attaching what it discovers to associations we already have. What happens when it can also influence which associations we acquire?"
+summary = "After years of hearing about chips being implanted in human brains, I think we are grossly underestimating how much of a read/write interface we can realise without an implant."
 rssHTML = true
 tags = ["memory", "language", "interaction design"]
 +++
 
-**I want more brain.**
+After years of hearing about chips being implanted in human brains, I think we are grossly underestimating how much of a read/write interface between a biological brain and a digital system we can realise without an implant.
 
-And after years of listening to announcements of literal chips being implanted into human brains, I am increasingly convinced that a significant portion of what I want can be achieved without opening my skull.
+It pains me to admit that after a lengthy scrolling session my thumb itches to swipe when somebody is talking too slowly. It thrills me, on the other hand, to recall the peculiar itching and tingling sensation in my head after long sessions of orchestrating AI agents.
 
-It pains me to admit that after particularly lengthy scrolling sessions, my thumb occasionally itches to swipe when somebody is talking too slowly.
+I have no idea what to make of the tingling. The thumb, however, is rather telling. Somebody has managed to introduce a perfectly ridiculous motor impulse into my interaction with another human being, in the absence of the device on which I acquired it.
 
-It thrills me, on the other hand, to recall the peculiar itching and tingling sensation somewhere in my head after long sessions of orchestrating AI agents.
+I get to observe the other direction of this interaction when I orchestrate agents. I can explain a distinction I learnt to make through years of work and, in the course of an afternoon, have a machine apply it to more material than I could personally inspect.
 
-I have absolutely no idea what the tingling is.
+What interests me is closing that loop. How do I get the benefit of what the machine learnt in the process, given that I still can’t inspect all that material?
 
-I do find my radically different reactions to these two experiences rather amusing. Especially considering how much of my remaining life I’m prepared to dedicate to increasing the bandwidth of the very interface whose existence I find disturbing.
+**I think a machine can extend the reach of human recall by attaching what it discovers to associations we already have.** With sufficiently fast and persistent feedback, I suspect we could learn to rely on that extension in much the same way we rely on our senses.
 
-## Read and write
+## How much of the environment do we take with us?
 
-Allow me to demonstrate a rather peculiar property of this interface.
+An astronaut comes back to Earth and, attempting to walk in a straight line, [can have the sensation of turning](https://ntrs.nasa.gov/citations/20040201527). Leave muscular atrophy aside for a moment. The relationship between a movement and the sensory consequences of that movement changed in orbit. His nervous system adapted. On landing, the relationship changed back considerably faster than he did.
 
-**Mother.**
+Now consider how much of the environment we adapt to consists of *other human beings*, themselves adapting to us.
 
-How much information have I just transmitted to you?
+In [an experiment by Michael Goldstein and Jennifer Schwade](https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/0/5427/files/2022/01/2008-Goldstein-Schwade-Psych_Sci.pdf), some mothers answered their babies’ babbling with vowels, others with words. A second group of mothers did the same thing, with one rather ingenious modification. They wore headphones that cued them to respond on a schedule determined by the babbling of *somebody else’s baby*.
 
-Six letters.
+Within ten minutes the babies in the first group had begun to change the way they babbled. Depending on how their mothers replied, they produced more resonant vowels or more syllables containing both a consonant and a vowel. The babies in the second group showed neither adjustment.
 
-How much information have I potentially made accessible to your consciousness?
+Imagine how little you would learn about the difference between those two experiences by transcribing what the mothers said.
 
-I don’t even know her name.
+Then consider the emotional load of the feedback through which we acquire our mother tongue. Think how desperately, on some occasions, children want to make themselves understood. Emotion can even affect which part of an experience you retain. In [a series of memory experiments](https://pubmed.ncbi.nlm.nih.gov/24311478/), an emotionally arousing image improved memory for what immediately preceded it when that item mattered to the participant’s task, and impaired it when the item had low priority.
 
-Perhaps you heard a voice. Had I been given the task of reproducing that voice for you, I’d have been in considerable trouble. Somewhere along the way you did an enormous amount of work on my behalf.
+We already have [prototypes of glasses through which a machine can follow much of what we see and hear](https://deepmind.google/models/project-astra/). With extended reality we can give it the opportunity to intervene in the same sensory streams, repeatedly, at the very moment something acquires significance to us.
 
-I find it beautiful that we call the first language we acquire our *mother tongue*. Try to imagine the circumstances under which you learnt the meaning of some of your first words. The urgency with which you wanted something. The joy of succeeding in making yourself understood. The sheer emotional load of the feedback.
+That is where I see the possibility of a much higher bandwidth of interaction. A great deal of what I would otherwise have to explain to the machine is happening in front of it. A great deal of what it would have to explain to me could become familiar through use. The experiment with the babies suggests a reason to care just as much about what elicited a reply as about how quickly it arrived.
 
-And here I am, decades later, with access to some of the consequences of that education, from God knows how far away, at the expense of six keystrokes.
+What, precisely, would we be learning to use together?
 
-I would very much like to have access to a machine on similarly favourable terms.
+## A structure accessible to both
 
-## How much brain can I use?
+I can remember why we decided against doing something years ago and have considerable difficulty remembering what the hell it was we decided against.
 
-I can already put enough artificial intelligence to work on a project of my own to become, in a surprisingly short period of time, one of the least informed participants in it.
+Suppose all I remember is that we wanted to be able to move things around without breaking references to them. I can search for that by meaning. An embedding model might do a brilliant job of finding the discussion.
 
-By the time I’ve read what everybody did, understood the implications and related them to everything else I’m doing, I’m tired. And the bastards are ready for another round.
+There is a blind spot I keep encountering even in elaborate AI systems. **I want the structure of what I’ve found so far to participate in deciding what I look for next.**
 
-I have considerably more intelligence at my disposal than I can integrate into my thinking.
+Group those decisions by what they affected and I recognise a piece of work we did on photographs. Looking through the photographs organised by person, I see two different people grouped under the same name. If I correct one mistaken identification, what happens to all the other photographs we attributed to that person on the strength of it?
 
-So here is what I want for my trouble.
+I’m now interested in the consequences of a correction. I could have started this search with absolutely no recollection that we ever dealt with faces.
 
-**I want a machine to be able to spend eight hours while I sleep extending the reach of a single word I already know.**
+There is a [small working example](/posts/how-to-keep-a-question/) of this kind of search. You can get from one facial expression to another by way of a word you might never have thought of supplying yourself.
 
-For this to be of much use to me, I have to be able to reach the things it discovered without knowing that it discovered them. Otherwise I first have to read the bloody report.
+What excites me about this is how little we have to assume about the mechanism of human recall to accommodate it in a formal system.
 
-That imposes a curious requirement on search.
+Take a collection and a vocabulary of properties. Select every object satisfying all the properties you’ve chosen. You can now ask two rather different questions. What else is true of *all* these objects? What is true of *some* of them and would allow me to make a further distinction?
 
-I have to be able to find something before I know what I’m looking for.
+The first question gives us a useful guarantee. Take all the properties common to your selection and fetch everything that has them. You get exactly your selection back. Every object in the selection has all those properties, and every object outside it lacks at least one of the properties you started with. In [formal concept analysis](https://iccl.inf.tu-dresden.de/w/images/4/49/IntroFCA-RW2019.pdf#page=8) the groups describable this way, ordered by inclusion, form a complete lattice.
 
-## One association will do
+The second question gives me something to look at while I’m trying to remember.
 
-Suppose all I can recall is a voice.
+With sufficiently rich descriptions, a single association can be enough to get me started. Each observation of the remaining possibilities can supply the next association. Given the same facts and choices, a program can compute every selection deterministically, even when I couldn’t have specified the final selection in advance.
 
-I can recognise it in a recording. Having recognised it, I can tell the machine whose voice it is. Now it can show me what else it has associated with that person. Among those things I recognise a place. I’m suddenly very interested in what happened there, including on occasions when that person was absent.
+And here we get to language. By the time I say *these photographs*, a program can have an exact reference to every photograph I mean. I can get to a photograph through a face, a place or an occasion. The machine can get to it through an identifier. Provided the photograph retains its identity independently of where we put it, we can reorganise the entire collection and keep referring to it.
 
-I can let go of the person. I can let go of the voice.
+## What the machine can contribute to my recall
 
-By now I’m pursuing a thought I didn’t have when I started.
+In 1962, [Douglas Engelbart described](https://dougengelbart.org/content/view/138/) a person working on a particular view of an argument while a computer incorporated the edits into an underlying structure from which it could produce other views of the argument.
 
-This is a blind spot I keep encountering even in quite elaborate AI systems that search by meaning. I want to see enough of the structure of what remains after each step for the observation itself to suggest the next step.
+Give the computer considerably more initiative.
 
-If you’d like to [try it for yourself](/posts/how-to-keep-a-question/), a handful of smiling faces will do.
+Suppose it goes through years of work and discovers that the same piece of software responsible for propagating a mistaken identification across my photographs also does it to the speakers in my recordings. It can attach that finding, together with the evidence for it, to the decision itself.
 
-What excites me is that we can give this process a precise mathematical structure. Take a collection of objects and the properties they share. From any group of objects a machine can determine which properties they have in common. From those properties it can determine which other objects satisfy them. Given the same facts, it can do this deterministically, in either direction.
+The next time I approach the problem through *either* of those activities, the connection is available to me. I need never have read the report. I need never have thought to ask what the two activities had in common. I may even have forgotten I put a machine to work on the problem.
 
-Where I see a familiar face, a program can have a persistent reference to a person. Where I recognise an occasion, it can have a set of people, a place and an interval of time. I can arrive at that occasion through any one of those associations. A program can pick up the very occasion I’m looking at and go to work on it.
+**How much of what a machine discovers in my absence can it put within reach of a thought I was already capable of having before it went to work?**
 
-And here’s the part I’ve been after for years.
+That is the sense in which I mean *shared brain matter*. I can contribute distinctions that have meaning to me. A machine can operate on them, discover consequences and extend the very structure through which I made those distinctions. As the volume of that structure grows, so can the reach of an association I already have.
 
-**The machine can attach the results of its work to the very structure through which I arrived at the thought that put it to work.**
+The more I think about it, the less sense it makes to stop at the data. If I can find a photograph through a person, why can’t I find the procedure that identified the person through the photograph? I’d like the language in which I ask the question to let me reach the question itself, the procedure that answered it and the rule that decided which associations to show me.
 
-Suppose I ask it to go through the recordings of that occasion and work out who else was there. During the night it finds a second voice we both know.
+How far can one take that? If the interpreter of the language is itself expressed in the language, what interprets the interpreter?
 
-Tomorrow I go looking for something to do with the second person. There, among the things I expected to find, is an occasion I had no idea the two of them had attended together.
+In a [reflective tower](https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TR-272.pdf#page=677) each interpreter runs under another interpreter, indefinitely. [Jim des Rivières and Brian Cantwell Smith](https://doi.org/10.1145/800055.802050) showed how to dispense with an infinity of machinery. If, above some finite level, each interpreter is simply interpreting a copy of the standard interpreter, one processor can stand in for that entire repeating part of the tower.
 
-I get to contribute a lifetime of meaning to a structure a machine can operate on. The machine gets to expand that structure at a rate I couldn’t hope to match. And I can use the same faculty of recall I’ve had all my life to find my way around the growing volume of it.
+What interests me is how little of such a system we would have to freeze. In particular, I have a very practical interest in being able to examine and change the rules by which a machine participates in my recall.
 
-That is what I mean by *shared brain matter*.
+## How non-invasive is this?
 
-## Now make it fast
+Imagine correcting the identification of a person in a photograph. Now imagine correcting an association you’ve acquired about that person over the course of ten years.
 
-There is a considerable difference between what I can do with a system if I sit down and operate it, and what I might become capable of if it participates in practically every waking hour of my life.
+Give a system access to what I see and hear for those ten years. Allow it a persistent bias in translation, in the parts of a conversation it chooses to recall, even in the few seconds of video it brings up whenever I encounter somebody. Give it the ability to observe my response and adjust the timing and emotional load of the next intervention.
 
-Some [astronauts returning to Earth](https://ntrs.nasa.gov/citations/20040201527) have experienced the sensation of turning while attempting to walk in a straight line. I’m fascinated by that interval during which the astronaut is back on Earth and some part of him is still in orbit.
+At what point will I supply the association myself?
 
-What sort of environment would I have to live in for a while to acquire an equally persistent expectation of having access to more brain?
-
-I think we’re getting dangerously close to being able to construct it.
-
-Imagine wearing a pair of glasses through which a machine can follow much of what you see and hear. It has access to years of context. It can intervene in what you see and hear, and it’s quick enough to do so while the association that prompted the intervention is still alive.
-
-There’s a second or two in which I recognise that voice, remember who was in the room and feel something about it. I want the machine there, *then*. By the time I’ve found the file and opened a form to describe it, good luck.
-
-I get quite excited thinking about what I could teach such a system in a year.
-
-Then I try to imagine what it could teach me.
-
-## Mother.
-
-The first time I wrote that word I had to leave practically everything to you.
-
-Now give me access to your family archive. Give me a choice of which five seconds of her voice you’ll hear. Let me choose the occasion on which you’ll hear it. Let me observe your reaction and improve my choice over time.
-
-Consider the [emotional contribution to what we remember](https://pubmed.ncbi.nlm.nih.gov/24311478/). Consider how much of your life I could spend rehearsing a particular association with you, even if you owned every single byte of the original material.
-
-How long before my intervention becomes unnecessary?
-
-My thumb itches even when the phone is nowhere near my hand.
-
-And I’m working as hard as I can to get this thing built.
+I’m quite happy to entertain the possibility that a machine could extend my capacity for recall to an extraordinary degree. I find it considerably harder to stomach that, having corrected the machine, I might have to spend years correcting myself.
 
 Scary.
 
