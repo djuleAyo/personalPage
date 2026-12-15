@@ -1,0 +1,7 @@
+{{- if site.Params.contactEmail -}}
+  <a href="mailto:{{ site.Params.contactEmail }}" data-event="Contact">{{ site.Params.contactEmail }}</a>
+{{- else -}}
+  {{- range where site.Params.social "name" "LinkedIn" -}}
+    <a href="{{ .url }}" data-event="Contact">Contact me on LinkedIn</a>
+  {{- end -}}
+{{- end -}}

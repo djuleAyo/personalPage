@@ -1,0 +1,15 @@
+<nav class="mast" aria-label="Main">
+  <a href="{{ absLangURL "" }}" class="signature">
+    {{ if .IsHome }}<img src="/avatar.png" alt="" width="42" height="42">{{ end }}
+    {{ site.Title }}
+  </a>
+  {{ range site.Menus.main }}
+    <a href="{{ .URL | relLangURL }}"{{ if hasPrefix $.RelPermalink (.URL | relLangURL) }} aria-current="{{ if eq $.RelPermalink (.URL | relLangURL) }}page{{ else }}true{{ end }}"{{ end }}>{{ .Name }}</a>
+  {{ end }}
+  <button type="button" id="dark-mode-toggle" aria-label="Switch colour theme" title="Switch colour theme" hidden>
+    <svg width="19" height="19" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+      <circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M10 2a8 8 0 0 0 0 16z"/>
+    </svg>
+  </button>
+</nav>

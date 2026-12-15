@@ -5,7 +5,12 @@ title = "Non-invasive shared brain matter"
 slug = "non-invasive-shared-brain-matter"
 description = "What would it take for a human and a machine to share a memory, extend it in both directions and carry the effects of the interaction away with them?"
 summary = "The machine has just corrected my recollection of when we last met. I’ve just corrected its recollection of who was there."
-rssHTML = true
+hackerNewsID = "50910476"
+images = ["/share/shared-brain.png"]
+nextSteps = [
+  { label = "Try the search with 156 emoji", url = "/posts/how-to-keep-a-question/", event = "Open search" },
+  { label = "Watch Worker Studio in glasses", url = "/projects/tmr/", event = "Open TMR" }
+]
 tags = ["memory", "language", "interaction design"]
 +++
 

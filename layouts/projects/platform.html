@@ -8,6 +8,7 @@
       <h1 class="title">{{ .Title }}</h1>
     </header>
     {{ .Content }}
+    {{ partial "connections.html" . }}
   </article>
 </section>
 {{ end }}

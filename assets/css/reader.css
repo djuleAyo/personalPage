@@ -1,0 +1,126 @@
+/* Site furniture and the reading paths between essays, prototypes and conversations. */
+body {
+  --paper:#faf9f5;
+  --ink:#111d2f;
+  --muted:#495665;
+  --rule:#c9cec9;
+  --accent:#ac3926;
+  --teal:#006b65;
+  --serif:Georgia, "Times New Roman", serif;
+  --sans:system-ui, sans-serif;
+  --mono:ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+body.colorscheme-dark {
+  --paper:#111923; --ink:#fbf6eb; --muted:#b4c1ce; --rule:#394451;
+  --accent:#ff977e; --teal:#75dcca;
+}
+@media (prefers-color-scheme:dark) {
+  body.colorscheme-auto {
+    --paper:#111923; --ink:#fbf6eb; --muted:#b4c1ce; --rule:#394451;
+    --accent:#ff977e; --teal:#75dcca;
+  }
+}
+body[class*="colorscheme-"] {background-color:var(--paper)}
+:focus-visible {outline:3px solid var(--teal); outline-offset:4px}
+html {scroll-padding:1.6rem}
+.mast,.notebook,.colophon {
+  width:min(106rem, 100% - clamp(3.6rem, 9vw, 10rem));
+  margin-inline:auto; color:var(--ink); font:1.6rem/1.55 var(--sans);
+}
+.mast {display:flex; align-items:center; gap:clamp(1.2rem,3vw,3.5rem); border-bottom:1px solid var(--rule); min-height:8rem}
+.mast,.section-heading {flex-wrap:wrap; row-gap:0}
+.notebook {overflow-wrap:anywhere}
+.mast a,.notebook a,.colophon a {color:inherit; text-underline-offset:.25em}
+.mast .signature {margin-right:auto; display:flex;align-items:center; gap:1.1rem; font-size:2.2rem; letter-spacing:-.055em; font-weight:750}
+.signature img {border-radius:50%; display:block; width:4.2rem; height:4.2rem; object-fit:cover}
+.mast a {display:inline-flex; align-items:center; min-height:4.4rem}
+.mast a[aria-current],.mast a:hover,.notebook a:hover,.colophon a:hover {color:var(--accent)}
+.mast button {cursor:pointer; color:inherit; background:none; padding:1.15rem; margin:0 -1.15rem 0 -.5rem; border:0; line-height:1}
+.mast svg {display:block}
+.mast button:hover {color:var(--accent)}
+.notebook h1,.notebook h2,.notebook h3,.colophon h2,.connections h2,.discussion h2 {
+  margin:0; color:inherit; letter-spacing:-.025em; font:600 2.4rem/1.25 var(--sans)
+}
+.feature {display:grid; align-items:center; grid-template-columns:1.05fr 1fr; gap:4%; padding:clamp(3rem,5vw,6.5rem) 0}
+.rubric,.colophon h2 {
+  margin:0 0 1.7rem; font:600 1.25rem/1.5 var(--mono); letter-spacing:.07em;
+  text-transform:uppercase; color:var(--accent)
+}
+.rubric span {margin:0 .3em}
+.feature h1 {font:400 clamp(5rem,5.8vw,7.7rem)/1.01 var(--serif); letter-spacing:-.048em; text-wrap:balance}
+.feature h1 a {font:inherit; color:inherit; text-decoration:none}
+.feature h1 a:hover {color:var(--teal)}
+.feature .dek {font:400 clamp(1.85rem,1.7vw,2.25rem)/1.47 var(--serif); max-width:44ch; margin:2.2rem 0; color:var(--muted)}
+.feature .read-link {display:inline-flex; align-items:center; gap:1.25rem; padding:.95rem 1.65rem; min-height:4.5rem; border-radius:.4rem; color:var(--paper); background:var(--ink); font-weight:600}
+.feature .read-link:hover {background:var(--teal); color:var(--paper); text-decoration:none}
+.resonance {display:block; width:100%; height:auto}
+.resonance .orbit-a {color:var(--teal)}
+.resonance .orbit-b {color:var(--accent)}
+.section-heading,.byline {border-top:1px solid var(--rule); padding:2.8rem 0 2.2rem; display:flex; align-items:baseline; column-gap:1.6rem; justify-content:space-between}
+.section-heading a {font-size:1.5rem; white-space:nowrap}
+.experiments {display:grid; grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.6rem,2.7vw,3rem); padding-bottom:4.2rem}
+.experiments a {display:block; text-decoration:none}
+.experiments a:hover h3 {text-decoration:underline}
+.experiments h3 {font-size:clamp(1.7rem,1.9vw,2.05rem); margin:1.45rem 0 .5rem}
+.experiments h3 span {color:var(--accent); font-size:.81em}
+.experiments p {font-weight:400; color:var(--muted); margin:0; font-size:1.55rem}
+.sample {display:flex; position:relative; aspect-ratio:16/9; overflow:hidden; background:#0b1422; border-radius:.5rem; align-items:center; justify-content:center; container-type:inline-size}
+.sample img {width:100%; height:100%;object-fit:cover;display:block}
+.sample.compass img {object-position:50% 68%}
+.sample .duration {position:absolute; bottom:8%; left:5%; color:white; background:#10151dd9; padding:.3rem .7rem; font:500 1.25rem/1.4 var(--mono); border-radius:3px}
+.faces {background:#e6e9df; color:#151e28}
+.faces span {display:grid; place-items:center; background:#fdfdfa8c; width:33%; aspect-ratio:1; border:1px solid #697863; border-radius:50%; font:4rem/1 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif; font-size:13cqw}
+.faces span+span {margin-left:-8%}
+.faces span:nth-child(2) {border-color:#b94a34; background:#ffbf9750; transform:translateY(-13%)}
+.writing {list-style:none; padding:0; margin:0 0 3rem}
+.writing li {display:flex; align-items:baseline; border-top:1px solid var(--rule); margin:0; padding:1.35rem 0; gap:2.8rem}
+.writing time {color:var(--muted); font:1.35rem/1.5 var(--mono); flex-shrink:0}
+.writing a {font:400 2.15rem/1.32 var(--serif)}
+.byline {justify-content:flex-start; gap:5.4rem}
+.byline p {margin:0; max-width:60ch}
+.byline a,.colophon a,.discussion-hn,.connections a {text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.2em}
+.colophon {border-top:1px solid var(--rule);display:grid; grid-template-columns:2fr 3fr; padding:3.2rem 0; gap:2.4rem}
+.colophon h2 {margin:0 0 .7rem}
+.colophon div {display:flex; flex-wrap:wrap; align-items:baseline; gap:0 2rem}
+.colophon h2 {width:100%}
+.colophon div a {padding:.65rem 0;overflow-wrap:anywhere}
+.colophon small {grid-column:1/-1; color:var(--muted)}
+.content article .post-content p {text-align:left; hyphens:manual}
+.content .post header {margin-top:3.5rem}
+.content .post {max-width:79rem}
+.post-content {overflow-wrap:anywhere}
+.content article .connections,.content article .discussion {margin-top:3rem; border-top:1px solid var(--rule); padding-top:2.4rem; font:1.65rem/1.55 var(--sans)}
+.content article :is(.connections,.discussion) h2 {font-size:2rem; margin:0 0 .8rem}
+.connections a {display:block; width:fit-content; padding:.6rem 0}
+.discussion-actions {display:flex; align-items:center; flex-wrap:wrap; gap:.5rem 2.4rem}
+.discussion-hn,.discussion-load {display:inline-flex; align-items:center; min-height:4.4rem}
+.discussion-load {font:inherit; font-size:1.5rem; background:transparent; color:inherit; padding:.8rem 1.25rem; cursor:pointer; border:1px solid var(--muted); border-radius:.5rem}
+.discussion-load:hover {border-color:var(--accent); color:var(--accent)}
+.discussion [hidden],.discussion-status:empty {display:none}
+.discussion-load:disabled {opacity:.75; cursor:wait}
+@media (max-width:760px) {
+  .feature {grid-template-columns:1fr; gap:1.3rem; padding-bottom:2.1rem}
+  .feature h1 {font-size:clamp(4.35rem,10.4vw,6rem); max-width:14ch}
+  .feature .dek {margin:1.6rem 0}
+  .resonance {max-width:33rem; margin-inline:auto}
+  .experiments,.colophon {grid-template-columns:1fr}
+  .experiments {gap:2.8rem; padding-bottom:3.6rem}
+  .experiments h3 {font-size:2.1rem}
+  .writing li,.byline {flex-direction:column; gap:.65rem}
+  .mast {font-size:1.45rem; min-height:6.6rem}
+  .mast .signature {font-size:1.95rem; gap:.6rem}
+  .signature img {width:3.4rem;height:3.4rem}
+  .section-heading h2 {font-size:2rem}
+  .content .post header {margin-top:1.8rem}
+}
+@media (max-width:370px) {
+  .signature img {display:none}
+  .mast {gap:1rem; font-size:1.35rem}
+  .section-heading {gap:.5rem}
+}
+.mast .signature,.mast a:not([aria-current]):not(:hover),.notebook .writing a:not(:hover) {color:var(--ink)}
+.content article .contact-line {text-align:left;hyphens:manual}
+.content .post .post-meta .date {display:flex; flex-wrap:wrap; font-size:1.5rem}
+.content .post .post-meta .tags {display:flex; gap:.5rem; flex-wrap:wrap; align-items:center; font-size:1.45rem}
+.post .tags .separator {display:none}
+.content .post header h1 {font:500 clamp(3.75rem,5.4vw,5.6rem)/1.09 var(--serif); letter-spacing:-.028em; color:var(--ink); overflow-wrap:anywhere; text-wrap:balance}

@@ -1,0 +1,8 @@
+{{ with .Params.nextSteps }}
+  <nav class="connections" aria-label="Related work">
+    <h2>Explore further</h2>
+    {{ range . }}
+      <a href="{{ .url }}" data-event="{{ .event }}">{{ .label }} <span aria-hidden="true">→</span></a>
+    {{ end }}
+  </nav>
+{{ end }}

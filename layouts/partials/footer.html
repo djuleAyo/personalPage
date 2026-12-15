@@ -1,0 +1,22 @@
+{{ $feed := "posts/index.xml" | absURL }}
+<footer class="colophon" id="follow">
+  <div>
+    <h2>New writing</h2>
+    <a href="{{ $feed }}" data-event="RSS">Posts RSS</a>
+    {{ with site.Params.newsletterURL }}
+      <a href="{{ . }}" data-event="Email signup">Subscribe by email</a>
+    {{ else }}
+      <a href="https://feedrabbit.com/subscriptions/new?url={{ $feed }}" data-event="Email signup">Email via Feedrabbit</a>
+    {{ end }}
+  </div>
+  <div>
+    <h2>Get in touch</h2>
+    {{ partial "contact.html" . }}
+    {{ range sort site.Params.social "weight" }}
+      {{ if or site.Params.contactEmail (ne .name "LinkedIn") }}
+        <a href="{{ .url }}" data-event="Social profile">{{ .name }}</a>
+      {{ end }}
+    {{ end }}
+  </div>
+  <small>© {{ site.Params.since }}–{{ now.Year }} {{ site.Params.author }} · Built with <a href="https://gohugo.io/">Hugo</a> and <a href="https://github.com/luizdepra/hugo-coder/">Coder</a></small>
+</footer>

@@ -1,0 +1,25 @@
+{{- $shortname := .Site.Config.Services.Disqus.Shortname -}}
+{{- $comments := and hugo.IsProduction (eq (urls.Parse site.BaseURL).Hostname "www.djuleayo.com") $shortname (not .Params.disableComments) -}}
+{{- if or .Params.hackerNewsID $comments -}}
+<section class="discussion" id="discussion" aria-labelledby="discussion-title">
+  <h2 id="discussion-title">Discussion</h2>
+  <div class="discussion-actions">
+    {{ with .Params.hackerNewsID }}
+      <a class="discussion-hn" href="https://news.ycombinator.com/item?id={{ . }}" data-event="HN discussion">Discuss on Hacker News</a>
+    {{ end }}
+    {{ if $comments }}
+      <button type="button" class="discussion-load" aria-controls="disqus_thread" data-event="Load comments" hidden>Load Disqus comments</button>
+    {{ end }}
+  </div>
+  {{ if $comments }}
+    <p class="discussion-status" role="status"></p>
+    <noscript><p>Enable JavaScript to load Disqus comments.</p></noscript>
+    <div id="disqus_thread" data-shortname="{{ $shortname }}"
+      data-url="{{ .Params.disqus_url | default .Params.canonicalUrl | default .Permalink }}"
+      {{ with .Params.disqus_identifier }}data-identifier="{{ . }}"{{ end }}
+      {{ with .Params.disqus_title }}data-title="{{ . }}"{{ end }}></div>
+    {{ $script := resources.Get "js/discussion.js" | minify | fingerprint }}
+    <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+  {{ end }}
+</section>
+{{- end -}}

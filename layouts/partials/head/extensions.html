@@ -6,3 +6,7 @@
   {{ $platformStyles := resources.Get "css/platform.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $platformStyles.RelPermalink }}" integrity="{{ $platformStyles.Data.Integrity }}" crossorigin="anonymous">
 {{ end }}
+{{ if and .IsPage (eq .Section "posts") }}
+  <link rel="alternate" type="application/rss+xml" href="{{ "posts/index.xml" | absURL }}" title="Posts by djuleayo">
+{{ end }}
+<style media="print">.mast,.colophon,.discussion {display:none}</style>

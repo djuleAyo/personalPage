@@ -1,5 +1,8 @@
 +++
 draft = false
+nextSteps = [
+  { label = "Explore the graph in Compass", url = "/projects/tmr/#compass-semantic-graph-navigation", event = "Open Compass" }
+]
 date = 2026-01-18T17:10:43+02:00
 title = "Dynamically Generated Languages vs MCP Servers"
 description = "Dynamically generated languages solve the same class of problems as MCP servers—and do it better."

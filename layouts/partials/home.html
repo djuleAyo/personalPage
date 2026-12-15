@@ -1,0 +1,56 @@
+{{ $essay := site.GetPage "/posts/non-invasive-shared-brain-matter" }}
+{{ $example := site.GetPage "/posts/how-to-keep-a-question" }}
+{{ $tmr := site.GetPage "/projects/tmr" }}
+<section class="notebook" aria-label="Writing and projects by djuleayo">
+  <div class="feature">
+    <div>
+      <p class="rubric">Featured essay <span>·</span> {{ $essay.ReadingTime }} min read</p>
+      <h1><a href="{{ $essay.RelPermalink }}" data-event="Open essay">{{ $essay.Title }}</a></h1>
+      <p class="dek">{{ $essay.Summary }}</p>
+      <a class="read-link" href="{{ $essay.RelPermalink }}" data-event="Open essay">Read the essay <span aria-hidden="true">→</span></a>
+    </div>
+    {{ partial "resonance.html" . }}
+  </div>
+
+  <div class="section-heading">
+    <h2>Working experiments</h2>
+    <a href="/projects/">All projects <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="experiments">
+    <a href="{{ $example.RelPermalink }}" data-event="Open search">
+      <div class="sample faces" aria-hidden="true"><span>😂</span><span>😅</span><span>🙃</span></div>
+      <h3>{{ $example.Title }} <span aria-hidden="true">↗</span></h3>
+      <p>Try three ways to search a collection of 156 emoji by association.</p>
+    </a>
+    <a href="{{ $tmr.RelPermalink }}" data-event="Open TMR">
+      <div class="sample">
+        <img width="1138" height="640" src="{{ ($tmr.Resources.GetMatch "worker-studio-glasses-poster.jpg").RelPermalink }}" alt="">
+        <span class="duration">▶ 1:07</span>
+      </div>
+      <h3>Worker Studio in glasses <span aria-hidden="true">↗</span></h3>
+      <p>Watch me work with coding agents through a pair of glasses.</p>
+    </a>
+    <a href="{{ $tmr.RelPermalink }}#compass-semantic-graph-navigation" data-event="Open Compass">
+      <div class="sample compass"><img width="1180" height="820" src="{{ ($tmr.Resources.GetMatch "compass-preview.png").RelPermalink }}" alt=""></div>
+      <h3>Compass <span aria-hidden="true">↗</span></h3>
+      <p>Pick a node, follow a relation and make it the centre of the graph.</p>
+    </a>
+  </div>
+
+  <div class="section-heading">
+    <h2>More writing</h2>
+    <a href="/posts/">All posts <span aria-hidden="true">→</span></a>
+  </div>
+  <ul class="writing">
+    {{ range first 4 (where (where site.RegularPages "Section" "posts") "Permalink" "not in" (slice $essay.Permalink $example.Permalink)) }}
+      <li>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format "Jan 2006" .Date }}</time>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </li>
+    {{ end }}
+  </ul>
+  <div class="byline">
+    <h2>About me</h2>
+    <p>I’m <a href="/about/">djuleayo</a>. I work on graph languages, search and voice interfaces. Most of these experiments live together in <a href="{{ $tmr.RelPermalink }}" data-event="Open TMR">theMonoRepo</a>, my personal computing environment.</p>
+  </div>
+</section>

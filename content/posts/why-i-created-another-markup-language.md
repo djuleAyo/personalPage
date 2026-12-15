@@ -1,5 +1,8 @@
 +++ 
 draft = false
+nextSteps = [
+  { label = "Try the search with 156 emoji", url = "/posts/how-to-keep-a-question/", event = "Open search" }
+]
 date = 2025-09-14T09:22:50+02:00
 title = "Why I created another markup language"
 description = "UX complexity is the missing development metric. It is the cost of interaction and arguably the most important metric."

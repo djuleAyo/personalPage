@@ -1,5 +1,8 @@
 +++ 
 draft = false
+nextSteps = [
+  { label = "See how PIM resolves commands", url = "/projects/pim/", event = "Open PIM" }
+]
 date = 2026-01-24T09:22:50+02:00
 title = "Why You Must Revisit the Stack Data Structure in the Age of AI"
 description = "With the rise of AI-assisted coding, execution has become cheap. You can let the AI do the wiring. What you cannot delegate is the choice of abstractions. And that changes everything."

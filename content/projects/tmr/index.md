@@ -7,6 +7,10 @@ context = "Personal project · Systems architecture"
 weight = -1
 draft = false
 layout = "platform"
+nextSteps = [
+  { label = "Read Non-invasive shared brain matter", url = "/posts/non-invasive-shared-brain-matter/", event = "Open essay" },
+  { label = "Try the search with 156 emoji", url = "/posts/how-to-keep-a-question/", event = "Open search" }
+]
 platform = true
 demo_url = "https://www.linkedin.com/posts/andrej-jovanovic-618b231a3_exobrain-xr-activity-7524104250797543424-L9XL"
 +++

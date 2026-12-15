@@ -7,6 +7,11 @@ description = "Try a search where the clue that gets you to the answer is the on
 summary = "I went looking for a drop of sweat and came away with an upside-down smile. Somewhere in between, a computer lent me a word."
 tags = ["search", "interaction design", "Chant"]
 interactive = true
+images = ["/share/question.png"]
+nextSteps = [
+  { label = "Explore the graph in Compass", url = "/projects/tmr/#compass-semantic-graph-navigation", event = "Open Compass" },
+  { label = "See how one object fits several hierarchies", url = "/projects/tmr/#lattice-groups-one-object-many-organizations", event = "Open TMR" }
+]
 +++
 
 I’ve just told the team I fixed the build. Somebody sends me a screenshot of the build failing.

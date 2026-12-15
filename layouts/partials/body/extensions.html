@@ -1,0 +1,3 @@
+{{ if and hugo.IsProduction (eq (urls.Parse site.BaseURL).Hostname "www.djuleayo.com") }}
+  <script defer data-domain="djuleayo.com" src="https://plausible.io/js/script.js"></script>
+{{ end }}

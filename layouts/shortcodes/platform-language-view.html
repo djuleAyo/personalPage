@@ -8,7 +8,7 @@
   <div class="platform-demo-heading"><span>GRAPH VISUALIZATION</span><span>3D graph navigation and rendering</span></div>
   {{ $video := .Page.Resources.GetMatch "language-graph-demo.mp4" }}
   {{ $poster := .Page.Resources.GetMatch "language-graph-poster.jpg" }}
-  <video controls playsinline preload="metadata" width="1280" height="720" poster="{{ $poster.RelPermalink }}" aria-label="3D graph visualization with labeled nodes and wireframe connections" aria-describedby="language-view-caption">
+  <video data-event="Play graph video" controls playsinline preload="metadata" width="1280" height="720" poster="{{ $poster.RelPermalink }}" aria-label="3D graph visualization with labeled nodes and wireframe connections" aria-describedby="language-view-caption">
     <source src="{{ $video.RelPermalink }}" type="video/mp4">
     <p><a href="{{ $video.RelPermalink }}">Watch the 3D graph recording</a>.</p>
   </video>

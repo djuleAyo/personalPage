@@ -18,7 +18,12 @@ style = "github-dark"
 [params]
   author = "djuleayo"
   info = "Scribe in Digital Domain"
-  description = "djuleayo's personal website"
+  description = "Essays and working experiments by djuleayo on human memory, graph languages, voice and spatial interfaces."
+  images = ["/share/djuleayo.png"]
+  mask_icon_color = "#111d2f"
+  # Set a public address or a hosted signup page here when available.
+  contactEmail = ""
+  newsletterURL = ""
   keywords = "blog,developer,personal"
   avatarurl = "/avatar.png"
   #gravatar = "john.doe@example.com"
@@ -32,11 +37,11 @@ style = "github-dark"
   enableTwemoji = true
 
   colorScheme = "auto"
-  hidecolorschemetoggle = false
+  hidecolorschemetoggle = true # The theme button lives in the header.
 
-  # customCSS = ["css/custom.css"]
+  customCSS = ["css/reader.css"]
   # customSCSS = ["scss/custom.scss"]
-  # customJS = ["js/custom.js"]
+  customJS = ["js/reader.js"]
 
 [taxonomies]
   category = "categories"
@@ -46,7 +51,7 @@ style = "github-dark"
 
 # Social links
 [[params.social]]
-  name = "Github"
+  name = "GitHub"
   icon = "fa-brands fa-github fa-2x"
   weight = 1
   url = "https://github.com/djuleAyo"

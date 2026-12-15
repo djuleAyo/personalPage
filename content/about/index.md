@@ -1,4 +1,9 @@
-# About
++++
+title = "About"
+description = "My path from mathematics and web development to associative search and graph languages."
++++
+
+{{< contact >}}
 
 ## Formal
 
