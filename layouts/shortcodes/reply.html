@@ -1,0 +1,58 @@
+<section data-interactive>
+{{- if eq (.Get 0) "return" -}}
+<div class="reply-echo">
+  <output id="reply-echo" hidden></output>
+  <button type="button" id="reply-forget" hidden>Forget my reply</button>
+  <span id="reply-cleared" hidden tabindex="-1">Reply forgotten.</span>
+</div>
+<noscript><p>🙃</p></noscript>
+<script>
+(() => {
+  const choices = document.getElementById('reply-choices');
+  const echo = document.getElementById('reply-echo');
+  const forget = document.getElementById('reply-forget');
+  const cleared = document.getElementById('reply-cleared');
+  const status = document.getElementById('reply-status');
+  const faces = Array.from(choices.querySelectorAll('button'));
+  function choose(face, forgotten = false) {
+    for (const button of faces) button.setAttribute('aria-pressed', String(face === button));
+    echo.textContent = face ? face.textContent : forgotten ? '' : '🙃';
+    echo.hidden = forgotten;
+    forget.hidden = !face;
+    cleared.hidden = !forgotten;
+    status.textContent = face ? 'Reply chosen. It stays on this page.' : 'Pick one. Your reply stays on this page.';
+  }
+  for (const face of faces) face.onclick = () => choose(face);
+  forget.onclick = () => {
+    choose(null, true);
+    cleared.focus({preventScroll:true});
+  };
+  choose(null);
+  choices.hidden = false;
+})();
+</script>
+{{- else -}}
+<style>
+article:has(#reply-choices) .post-content p {text-align:left; hyphens:manual; text-wrap:pretty}
+.reply-echo, #reply-choices {text-align:center; margin:1.7em auto}
+.reply-echo output, #reply-choices button {font:normal 2.1em/1.3 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.reply-echo output {font-size:3.6em}
+#reply-choices button, #reply-forget {background:none;color:inherit;cursor:pointer}
+#reply-choices button {padding:.25em; border:1px solid transparent; border-radius:.36em; margin:0 .08em}
+#reply-choices button:hover {background:rgba(127,127,127,.11)}
+#reply-choices button[aria-pressed=true] {background:rgba(79,140,232,.16); border-color:#5786ce}
+#reply-status, #reply-forget, .reply-echo span {font:500 .8em/1.4 system-ui,sans-serif}
+#reply-status {display:block; margin-top:.7em}
+#reply-forget:not([hidden]) {display:block; margin:0 auto; padding:.75em; text-decoration:underline; text-underline-offset:.2em; border:0}
+#reply-choices button:focus-visible, #reply-forget:focus-visible {outline:2px solid currentColor; outline-offset:2px}
+@media (max-width:390px){#reply-choices button{font-size:1.8em}}
+</style>
+<div id="reply-choices" hidden role="group" aria-label="Choose your reply">
+  <button type="button" aria-label="Smile with a drop of sweat">😅</button>
+  <button type="button" aria-label="Upside-down smile">🙃</button>
+  <button type="button" aria-label="Grimace">😬</button>
+  <span id="reply-status" role="status"></span>
+</div>
+<noscript><p>Let’s send an upside-down smile. 🙃</p></noscript>
+{{- end -}}
+</section>
