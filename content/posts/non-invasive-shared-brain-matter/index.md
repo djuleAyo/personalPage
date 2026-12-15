@@ -4,28 +4,30 @@ date = 2026-12-15T20:00:00+01:00
 title = "Non-invasive shared brain matter"
 slug = "non-invasive-shared-brain-matter"
 description = "What would it take for a human and a machine to share a memory, extend it in both directions and carry the effects of the interaction away with them?"
-summary = "I think we can realise shared brain matter without an implant. We have a mathematical structure that accommodates human recall, and the means to read and write in both directions."
+summary = "The machine has just corrected my recollection of when we last met. I’ve just corrected its recollection of who was there."
 rssHTML = true
 tags = ["memory", "language", "interaction design"]
 +++
 
-After years of hearing about chips being implanted in human brains, I think we’re overlooking a possibility. **We can realise shared brain matter without an implant.**
+I remember a place. Looking through photographs of that place, I recognise a face. Looking at who else appears with that person, I find myself wondering when we were all together for the last time.
+
+I think I know. Then the machine finds a recording of a later gathering I’d completely forgotten about. Listening to it, I recognise the laugh of somebody outside the frame. I tell the machine who else was there.
+
+The machine has just corrected my recollection of *when* we last met. I’ve just corrected its recollection of *who* was there.
+
+**I think we can realise shared brain matter without an implant.**
 
 By *shared* I mean that I can use my faculty of recall to reach something a machine has learnt, and the machine can use its capacity for computation to act on something I remember. Each of us can extend what the other has access to.
 
-It pains me to admit that after a lengthy scrolling session my thumb itches to swipe when somebody is talking too slowly. It thrills me, on the other hand, to recall the peculiar tingling sensation in my head after long sessions of orchestrating AI agents.
-
-I have no idea what to make of the tingling. I find the thumb particularly interesting because the impulse persists in the absence of the device on which I acquired it.
-
-I think we need three things for a read/write interface of this kind to extend as far as memory.
+What would we need to build a read/write interface like that?
 
 ## 1. A structure we can both use
 
 I can find something by remembering where I put it. With an embedding model I can search by describing what I mean. There is a third way of searching that I miss even in quite elaborate AI systems.
 
-I remember a place. Looking through photographs of the place I recognise a face. Looking at who else appears with that person, I realise I’m interested in the last occasion on which we were all together. It may have been somewhere else entirely.
+When I started looking through the photographs, I couldn’t have described what I was looking for. The question of when we last met hadn’t even occurred to me.
 
-One association was enough to get me started. **At each step, what I could see of the remaining possibilities suggested the next step.** I didn’t even know what I was looking for when I started.
+One association was enough to get me started. **At each step, what I could see of the remaining possibilities suggested the next step.**
 
 A great deal of human recall depends on what is available to remind us. In a [classic experiment by Endel Tulving and Zena Pearlstone](https://www.alicekim.ca/7.ET_Pearlstone.pdf), people remembered more words from a list when given the names of the categories the words belonged to.
 
@@ -49,7 +51,9 @@ We already have [prototype glasses through which a machine can follow speech and
 
 ## 3. From the digital system to the biological brain
 
-Now the machine can look through both collections for the last time we were all together. Suppose it finds a recording of a gathering I’d completely forgotten about. It plays a few seconds. I recognise the laugh of somebody outside the frame. Now I can tell the machine who else was there. And from then on, that person too is a way of finding the recording.
+Think about what happens the *next* time I look for something to do with the person whose laugh I recognised. Among the things I can find is a recording in which that person never appears on screen.
+
+I can now reach it through an association I made only because the machine reminded me of the occasion in the first place.
 
 **A machine can keep expanding the volume of information accessible through associations I already have.**
 
@@ -68,6 +72,10 @@ What happens when we introduce a persistent skew at the level of *meaning*?
 Suppose that every time I encounter a particular person, my glasses bring up a few seconds of our last disagreement. Every recording is genuine. The machine can observe my reaction, adjust the timing and choose a more emotionally charged passage. A slight bias in real-time translation might do the job just as well.
 
 How long before the association occurs to me unaided?
+
+It pains me to admit that after a lengthy scrolling session my thumb itches to swipe when somebody is talking too slowly.
+
+The phone can be in another room.
 
 I’m thrilled by the prospect of a machine being able to participate in my recall. I’m considerably less comfortable with the prospect of having to spend years correcting an association in myself that took me a few seconds to correct in the machine.
 
