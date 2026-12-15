@@ -1,0 +1,223 @@
+<section data-interactive>
+{{- if eq (.Get 0) "edit" -}}
+<div id="recall-edit" class="recall-box">
+  <label hidden><input type="checkbox"> Include 🙂 among the awkward faces</label>
+  <div class="recall-line"><span>Saved list</span> <span class="recall-pair">😅 🙃</span></div>
+  <div class="recall-line"><span>Which smiling faces are awkward now?</span> <span class="recall-pair" data-live aria-live="polite" aria-atomic="true">😅 🙃</span></div>
+  <div class="recall-line" data-common hidden>
+    <span>Who fits all the clues that <span class="recall-glyphs">🙂 and 🙃</span> share?</span>
+    <span class="recall-muted" aria-live="polite" aria-atomic="true" data-total></span>
+    <span class="recall-pair" data-group></span>
+  </div>
+  <noscript>Adding awkwardness to 🙂 gives the question a third match. The saved pair stays the same. The group sharing all the clues of 🙂 and 🙃 shrinks from ten to three.</noscript>
+</div>
+{{- else if eq (.Get 0) "rule" -}}
+<div id="recall-rule" class="recall-box" role="group" aria-label="Compare two ways of choosing clues">
+  <div class="recall-muted">28 emoji tagged blue · 64 possible clues</div>
+  <div data-blue></div>
+  <label hidden><input type="checkbox" aria-controls="recall-ranked"> Give feelings priority</label>
+  <ol id="recall-ranked" aria-live="polite" aria-atomic="true"></ol>
+  <noscript>Rank by number of matches and you get yellow, flag, geographic region, the flag category and country. Put feelings first and you get fear, sadness, awkwardness, joy and relief.</noscript>
+</div>
+<script>
+(() => {
+  const main = document.getElementById("recall-search");
+  const edit = document.getElementById("recall-edit");
+  const rule = document.getElementById("recall-rule");
+  if (!main || !edit || !rule) return;
+  // Snapshot of the 156 items and 139 useful categories from Gred's
+  // projectCollectionCompass on emojis.chant. Indices are local to this page.
+  const {items, clues, feelings} = {{ .Page.Resources.Get "compass.json" | transform.Unmarshal }};
+  const universe = items.map((_, i) => i);
+  const faces = "is Smiling Face Emoji", blue = "has blue", awkward = "has awkwardness";
+  const initial = [blue, faces];
+  const pins = new Set(initial);
+  const toggle = edit.querySelector("input");
+  const extra = items.indexOf("🙂"), inverted = items.indexOf("🙃");
+  const order = ["😂", "😅", "🙃"].map(g => items.indexOf(g));
+  const matches = (i, key) => clues[key].includes(i) || (toggle.checked && key === awkward && i === extra);
+  const filter = keys => universe.filter(i => keys.every(key => matches(i, key)));
+  const glyphs = ids => [...order.filter(i => ids.includes(i)), ...ids.filter(i => !order.includes(i))]
+    .map(i => items[i]).join(" ");
+  const get = key => main.querySelector("[data-" + key + "]");
+  const label = key => key === faces ? "smiling face" : key === "has flag" ? "tagged flag" :
+    key.startsWith("has ") ? key.slice(4).toLowerCase() : key.replace(/ Emoji$/, "").toLowerCase();
+  const button = (key, size) => {
+    const b = document.createElement("button");
+    const remove = pins.has(key);
+    b.type = "button";
+    b.dataset.key = key;
+    b.textContent = label(key);
+    const suffix = document.createElement("span");
+    suffix.textContent = remove ? "×" : String(size);
+    b.append(suffix);
+    b.setAttribute("aria-label", remove ? "Remove " + label(key) : "Add " + label(key) + ", " + size + (size === 1 ? " match" : " matches"));
+    b.onclick = () => {
+      if (remove) pins.delete(key);
+      else pins.add(key);
+      render();
+      if (remove && get("pins").querySelector("button")) get("pins").querySelector("button").focus({preventScroll:true});
+      else get("results").focus({preventScroll:true});
+    };
+    return b;
+  };
+  function choicesFor(ids) {
+    return Object.keys(clues).map(key => [key, ids.filter(i => matches(i, key)).length])
+      .filter(([, n]) => n > 0 && n < ids.length)
+      .sort(([a, n], [b, m]) => m - n || a.localeCompare(b, "en"));
+  }
+  function render() {
+    const active = [...pins];
+    const ids = filter(active);
+    const choices = choicesFor(ids);
+    get("pins").replaceChildren(...active.map(key => button(key)));
+    if (!active.length) get("pins").textContent = "All emoji";
+    get("count").textContent = ids.length + " of " + items.length;
+    const results = get("results");
+    results.dataset.size = ids.length <= 5 ? "large" : ids.length <= 30 ? "medium" : "small";
+    results.textContent = glyphs(ids);
+    results.scrollTop = 0;
+    get("choices").replaceChildren(...choices.slice(0, 5).map(([key, n]) => button(key,n)));
+    const select = get("more");
+    select.hidden = choices.length <= 5;
+    select.replaceChildren(new Option("All " + choices.length + " clues…", ""),
+      ...choices.map(([key, n]) => new Option(key + " (" + n + ")",key)));
+    const hint = get("hint");
+    if (pins.has(blue) && pins.has(faces) && pins.has(awkward)) hint.textContent = "Now remove blue above.";
+    else if (pins.size === 2 && pins.has(faces) && pins.has(awkward)) hint.textContent = "You kept the feeling and lost the colour.";
+    else if (!choices.length) hint.textContent = "Remove a clue above to widen the search.";
+    else hint.textContent = "Choose another clue";
+    get("reset").hidden = active.join("|") === initial.join("|");
+  }
+  function compare() {
+    edit.querySelector("[data-live]").textContent = glyphs(filter([faces, awkward]));
+    const shared = Object.keys(clues).filter(key => matches(extra, key) && matches(inverted, key));
+    const group = filter(shared);
+    edit.querySelector("[data-total]").textContent = group.length + " faces";
+    edit.querySelector("[data-group]").textContent = glyphs(group);
+  }
+  get("more").onchange = event => {
+    if (!event.target.value) return;
+    pins.add(event.target.value);
+    render();
+    get("results").focus({preventScroll:true});
+  };
+  get("reset").onclick = () => {
+    pins.clear();
+    initial.forEach(key => pins.add(key));
+    render();
+    get("results").focus({preventScroll:true});
+  };
+  toggle.onchange = () => { compare(); render(); };
+  const priority = rule.querySelector("input");
+  const blueIds = filter([blue]);
+  rule.querySelector("[data-blue]").textContent = glyphs(blueIds);
+  function rank() {
+    const choices = choicesFor(blueIds);
+    if (priority.checked) choices.sort(([a], [b]) => Number(feelings.includes(b)) - Number(feelings.includes(a)));
+    const rows = choices.slice(0,5).map(([key, n]) => {
+      const row = document.createElement("li");
+      const count = document.createElement("span");
+      count.textContent = String(n);
+      row.textContent = label(key);
+      row.style.setProperty("--share", (n * 100 / blueIds.length) + "%");
+      row.append(count);
+      return row;
+    });
+    rule.querySelector("ol").replaceChildren(...rows);
+  }
+  priority.onchange = rank;
+  rank();
+  rule.querySelector("label").hidden = false;
+  compare();
+  render();
+  get("controls").hidden = false;
+  edit.querySelector("label").hidden = false;
+  edit.querySelector("[data-common]").hidden = false;
+})();
+</script>
+{{- else -}}
+<style>
+article:has(#recall-search) :is(pre,.recall-glyphs,.recall-box label) {font-variant-emoji:emoji}
+article:has(#recall-search) .post-content p{text-align:left;hyphens:manual;text-wrap:pretty}
+article:has(#recall-search) pre code{white-space:pre-wrap;overflow-wrap:anywhere;display:block}
+.recall-box {
+  --ink: #182635; --blue: #154ea1; --line: #c8d6e6; --muted: #435972;
+  --paper: #f5f8fd; --surface: white; --bar: #d4e6fb; --selected: white; --focus: #b14c02;
+  color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 15px;
+  font: 400 16px/1.4 system-ui,sans-serif; margin: 1.55em 0; padding: clamp(14px,3vw,26px);
+  text-align: left; color-scheme: light;
+}
+.colorscheme-dark .recall-box {
+  --ink:#edf4fb; --blue:#9ccaff; --line:#445568; --muted:#b2c5d8;
+  --paper:#1b2531; --surface:#263549; --bar:#375b83; --selected:#101f2f; --focus:#ffd29d;
+  color-scheme: dark;
+}
+.recall-box [hidden]{ display:none !important }
+.recall-row,.recall-line,.recall-box [data-pins],.recall-box [data-choices] {
+  display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+}
+.recall-row, .recall-line{justify-content:space-between}
+.recall-line{font-size:0.98em; padding:9px 0; gap:12px}
+.recall-box .recall-pair{font:normal 1.65em/1.25 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.recall-box .recall-line + .recall-line{border-top:1px solid var(--line)}
+.recall-box label:not([hidden]){display:flex; align-items:center; gap:10px; cursor:pointer; color:var(--blue); font-size:.93em; font-weight:600; margin:14px 0 0}
+.recall-box input[type=checkbox]{display:block;position:static;accent-color:var(--blue);width:20px;height:20px;margin:0; flex-shrink:0}
+#recall-edit label:not([hidden]){margin:0 0 8px}
+#recall-edit [data-group]{width:100%;line-height:1.5;text-wrap:balance}
+.recall-box button,.recall-box select{
+  appearance:auto; border:1px solid var(--line); margin:0; border-radius:10px; cursor:pointer;
+  font:550 15px/1.25 system-ui,sans-serif; letter-spacing:normal; text-transform:none; height:auto;
+  min-height:42px; padding:9px 13px; background:var(--surface); color:var(--blue);max-width:100%;
+}
+.recall-box button{display:inline-flex; align-items:center;gap:10px}
+.recall-box [data-pins] button{background:var(--blue);color:var(--selected);border-color:var(--blue)}
+.recall-box [data-reset]{border:0;background:none;text-decoration:underline;padding:0 3px;min-height:32px}
+.recall-box button:hover,.recall-box select:hover{border-color:var(--blue);text-decoration:underline}
+.recall-box button span{opacity:.85;font-weight:400;font-size:.94em}
+.recall-box [data-pins] button span{font-size:1.18em;line-height:1}
+.recall-box [data-results]{
+  margin:16px 0; font:400 clamp(53px,9vw,80px)/1.4 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif; text-align:center;
+  overflow:auto;max-height:236px; min-height:90px; padding:6px 0; overflow-wrap:anywhere;
+}
+.recall-box [data-results][data-size=medium]{font-size:32px}
+.recall-box [data-results][data-size=small]{font-size:26px}
+#recall-rule [data-blue]{
+  font:400 26px/1.55 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
+  margin:12px 0; padding-bottom:12px; border-bottom:1px solid var(--line); text-align:center;
+}
+#recall-rule [data-blue]:empty{display:none}
+#recall-ranked{list-style:none; padding:0; margin:16px 0 0}
+#recall-ranked:empty{display:none}
+#recall-ranked li{
+  display:flex; justify-content:space-between; align-items:center;
+  background:linear-gradient(90deg,var(--bar) var(--share),var(--surface) var(--share));
+  color:var(--ink); border-radius:5px; margin:5px 0 0; padding:6px 11px; font:500 15px/1.4 system-ui,sans-serif;
+}
+#recall-ranked li span{font-variant-numeric:tabular-nums}
+.recall-box [data-hint],.recall-box .recall-muted{font-size:14px; color:var(--muted);font-weight:500}
+.recall-box [data-hint]{border-top:1px solid var(--line);padding-top:12px}
+.recall-box [data-choices]:not(:empty),.recall-box [data-more],.recall-box [data-pins]{margin-top:10px}
+.recall-box :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.recall-box {container-type:inline-size}
+@container (width < 370px) {
+  .recall-box button {font-size:14px;padding:8px;gap:6px}
+  .recall-box [data-choices]{gap:6px}
+}
+@media print{.recall-box {break-inside:avoid}.recall-box [data-controls],.recall-box label:not([hidden]){display:none}}
+</style>
+<div id="recall-search" class="recall-box" role="group" aria-label="Explore the emoji collection">
+  <div class="recall-row"><span class="recall-muted">Your clues · <span aria-live="polite" data-count>2 of 156</span></span>
+    <button type="button" data-reset hidden>Reset clues</button>
+  </div>
+  <div data-pins>blue · smiling face</div>
+  <div data-results tabindex="-1" aria-live="polite" aria-atomic="true">😂 😅</div>
+  <div data-controls hidden>
+    <div data-hint></div>
+    <div data-choices></div>
+    <select data-more hidden aria-label="Choose from all remaining clues"></select>
+  </div>
+  <noscript>Blue and smiling leave two faces. Joy picks 😂. Both relief and awkwardness pick 😅.</noscript>
+</div>
+{{- end -}}
+</section>

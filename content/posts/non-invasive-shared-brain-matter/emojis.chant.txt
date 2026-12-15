@@ -1,0 +1,375 @@
+Emoji /
+  FlagEmoji /
+    @"🇲🇪"
+    @"🇺🇦"
+    @"🇸🇪"
+    @"🇪🇸"
+    @"🇨🇴"
+    @"🇯🇲"
+    @"🇻🇦"
+    @"🇯🇵"
+    @"🇨🇦"
+    @"🇧🇷"
+    @"🇦🇷"
+    @"🇲🇽"
+    @"🇺🇸"
+    @"🇬🇧"
+    @"🇫🇷"
+    @"🇩🇪"
+    @"🇮🇹"
+    @"🇳🇱"
+    @"🇳🇴"
+    @"🇪🇺"
+    @"🇨🇳"
+    @"🇮🇳"
+    @"🇿🇦"
+    @"🇦🇺"
+  FaceEmoji /
+    SmilingFaceEmoji /
+      @"😀"
+      @"😅"
+      @"😂"
+      @"😊"
+      @"😍"
+      @"😎"
+      @"🤩"
+      @"🥳"
+      @"🙂"
+      @"🙃"
+    DistressedFaceEmoji /
+      @"😢"
+      @"😡"
+      @"😭"
+      @"😱"
+      @"😤"
+      @"😰"
+    @"😬"
+    @"🤔"
+    @"😴"
+    @"🙄"
+    @"😮"
+    @"🤯"
+  HeartEmoji /
+    @"💛"
+    @"💙"
+    @"❤️"
+    @"🧡"
+    @"💚"
+    @"💜"
+    @"🩷"
+    @"🤍"
+    @"🖤"
+  ShapeEmoji /
+    CircleEmoji /
+      @"🟡" @"🟠" @"🔴" @"🟣" @"🔵" @"🟢" @"🟤" @"⚪" @"⚫"
+    SquareEmoji /
+      @"🟨" @"🟧" @"🟥" @"🟪" @"🟦" @"🟩" @"🟫" @"⬜" @"⬛"
+  PlantEmoji /
+    FlowerEmoji /
+      @"🌻"
+      @"🌹"
+      @"🌷"
+      @"🌸"
+      @"🌺"
+      @"🪻"
+    TreeEmoji /
+      @"🌲"
+      @"🌳"
+      @"🌴"
+    @"🌿"
+    @"☘️"
+    @"🌵"
+  AnimalEmoji /
+    MammalEmoji /
+      @"🐶"
+      @"🐱"
+      @"🐭"
+      @"🐰"
+      @"🦊"
+      @"🐻"
+      @"🐼"
+      @"🐨"
+      @"🦁"
+      @"🐯"
+      @"🦒"
+      @"🐘"
+    BirdEmoji /
+      @"🐧"
+      @"🦉"
+      @"🦜"
+    InsectEmoji /
+      @"🦋"
+      @"🐝"
+      @"🐞"
+    FishEmoji /
+      @"🐠"
+      @"🦈"
+  FoodEmoji /
+    FruitEmoji /
+      @"🍎"
+      @"🍏"
+      @"🍐"
+      @"🍌"
+      @"🍋"
+      @"🍊"
+      @"🍓"
+      @"🍉"
+      @"🍇"
+      @"🫐"
+    VegetableEmoji /
+      @"🥕"
+      @"🥦"
+      @"🌽"
+      @"🌶️"
+      @"🍆"
+    PreparedFoodEmoji /
+      @"🍕"
+      @"🍔"
+      @"🍜"
+      @"🍣"
+  WeatherEmoji /
+    @"☀️"
+    @"⛅"
+    @"☁️"
+    @"🌧️"
+    @"⛈️"
+    @"🌩️"
+    @"❄️"
+    @"🌈"
+    @"🌫️"
+  SportEmoji /
+    @"⚽"
+    @"🏀"
+    @"🎾"
+    @"🏐"
+    @"🏈"
+    @"🏒"
+    @"🏊"
+    @"🛹"
+  VehicleEmoji /
+    @"🚗"
+    @"🚲"
+    @"🚌"
+    @"🚆"
+    @"✈️"
+    @"🚁"
+    @"⛵"
+    @"🚢"
+  MusicEmoji /
+    @"🎸"
+    @"🎹"
+    @"🥁"
+    @"🎻"
+    @"🎺"
+    @"🎷"
+    @"🪈"
+
+Country /
+  Montenegro Ukraine Sweden Spain Colombia Jamaica @"Vatican City" Japan Canada
+  Brazil Argentina Mexico @"United States" @"United Kingdom" France Germany Italy Netherlands Norway China India @"South Africa" Australia
+
+GeographicRegion /
+  Europe Asia Africa Oceania NorthAmerica SouthAmerica
+
+Color /
+  ChromaticColor /
+    yellow orange red pink purple blue green brown
+  AchromaticColor /
+    white black gray
+
+yellow/(@"💛" @"🟡" @"🟨")
+orange/(@"🧡" @"🟠" @"🟧")
+red/(@"❤️" @"🔴" @"🟥")
+pink/@"🩷"
+purple/(@"💜" @"🟣" @"🟪")
+blue/(@"💙" @"🔵" @"🟦")
+green/(@"💚" @"🟢" @"🟩")
+brown/(@"🟤" @"🟫")
+white/(@"🤍" @"⚪" @"⬜")
+black/(@"🖤" @"⚫" @"⬛")
+
+AffectiveState /
+  Emotion /
+    joy
+    relief
+    sadness
+    anger
+    fear
+    surprise
+    admiration
+  affection
+  awkwardness
+  tension
+  boredom
+  tiredness
+  curiosity
+
+Habitat /
+  LandHabitat /
+    forest savanna desert meadow coast
+  WaterHabitat /
+    ocean reef
+  polar
+
+Setting /
+  indoors outdoors
+  TransportSetting /
+    road rail air water
+
+Activity /
+  ballGame boardSport watersport winterSport
+  publicTransit personalTransport
+
+Flavor /
+  sweet sour spicy savory
+
+InstrumentFamily /
+  stringInstrument keyboardInstrument percussionInstrument brassInstrument woodwindInstrument
+
+@"🇲🇪".(flag Montenegro Europe red yellow)
+@"🇺🇦".(flag Ukraine Europe yellow blue)
+@"🇸🇪".(flag Sweden Europe yellow blue)
+@"🇪🇸".(flag Spain Europe yellow red)
+@"🇨🇴".(flag Colombia SouthAmerica yellow blue red)
+@"🇯🇲".(flag Jamaica NorthAmerica yellow green black)
+@"🇻🇦".(flag @"Vatican City" Europe yellow white)
+@"🇯🇵".(flag Japan Asia red white)
+@"🇨🇦".(flag Canada NorthAmerica red white)
+@"🇧🇷".(flag Brazil SouthAmerica green yellow blue white)
+@"🇦🇷".(flag Argentina SouthAmerica blue white yellow)
+@"🇲🇽".(flag Mexico NorthAmerica green white red)
+@"🇺🇸".(flag @"United States" NorthAmerica red white blue)
+@"🇬🇧".(flag @"United Kingdom" Europe red white blue)
+@"🇫🇷".(flag France Europe blue white red)
+@"🇩🇪".(flag Germany Europe black red yellow)
+@"🇮🇹".(flag Italy Europe green white red)
+@"🇳🇱".(flag Netherlands Europe red white blue)
+@"🇳🇴".(flag Norway Europe red white blue)
+@"🇪🇺".(flag Europe blue yellow)
+@"🇨🇳".(flag China Asia red yellow)
+@"🇮🇳".(flag India Asia orange white green blue)
+@"🇿🇦".(flag @"South Africa" Africa red blue green yellow black white)
+@"🇦🇺".(flag Australia Oceania blue red white)
+
+@"😀".(face yellow joy)
+@"😅".(face yellow blue relief awkwardness)
+@"😂".(face yellow blue joy)
+@"😊".(face yellow joy affection)
+@"😍".(face yellow red affection admiration)
+@"😎".(face yellow black joy)
+@"🤩".(face yellow admiration)
+@"🥳".(face yellow joy)
+@"🙂".(face yellow joy)
+@"🙃".(face yellow awkwardness)
+@"😬".(face yellow white tension awkwardness)
+@"😢".(face yellow blue sadness)
+@"😡".(face red orange anger)
+@"😭".(face yellow blue sadness)
+@"😱".(face yellow blue fear surprise)
+@"😤".(face yellow anger)
+@"😰".(face yellow blue fear tension)
+@"🤔".(face yellow curiosity)
+@"😴".(face yellow blue tiredness)
+@"🙄".(face yellow white boredom)
+@"😮".(face yellow surprise)
+@"🤯".(face yellow orange surprise)
+
+@"💛".(heart affection)
+@"💙".(heart affection)
+@"❤️".(heart affection)
+@"🧡".(heart affection)
+@"💚".(heart affection)
+@"💜".(heart affection)
+@"🩷".(heart affection)
+@"🤍".(heart affection)
+@"🖤".(heart affection)
+
+@"🌿".(sprig nature green)
+@"☘️".(nature green meadow)
+@"🌵".(nature green desert)
+@"🌻".(nature yellow green)
+@"🌹".(nature red green)
+@"🌷".(nature pink green)
+@"🌸".(nature pink)
+@"🌺".(nature pink red)
+@"🪻".(nature purple green)
+@"🌲".(nature green forest)
+@"🌳".(nature green forest)
+@"🌴".(nature green coast)
+
+@"🐶".(brown)
+@"🐱".(orange)
+@"🐭".(gray)
+@"🐰".(white)
+@"🦊".(orange white forest)
+@"🐻".(brown forest)
+@"🐼".(black white forest)
+@"🐨".(gray forest)
+@"🦁".(yellow brown savanna)
+@"🐯".(orange black forest)
+@"🦒".(yellow brown savanna)
+@"🐘".(gray savanna forest)
+@"🐧".(black white polar ocean)
+@"🦉".(brown forest)
+@"🦜".(red blue green forest)
+@"🦋".(blue meadow)
+@"🐝".(yellow black meadow)
+@"🐞".(red black meadow)
+@"🐠".(yellow blue ocean reef)
+@"🦈".(gray ocean)
+
+@"🍎".(red sweet)
+@"🍏".(green sour)
+@"🍐".(green sweet)
+@"🍌".(yellow sweet)
+@"🍋".(yellow sour)
+@"🍊".(orange sweet)
+@"🍓".(red green sweet)
+@"🍉".(red green sweet)
+@"🍇".(purple sweet)
+@"🫐".(blue sweet)
+@"🥕".(orange green sweet)
+@"🥦".(green)
+@"🌽".(yellow green sweet)
+@"🌶️".(red green spicy)
+@"🍆".(purple green)
+@"🍕".(red yellow savory)
+@"🍔".(brown green yellow savory)
+@"🍜".(yellow savory)
+@"🍣".(orange white savory)
+
+@"☀️".(yellow outdoors)
+@"⛅".(white yellow outdoors)
+@"☁️".(white outdoors)
+@"🌧️".(blue gray outdoors)
+@"⛈️".(yellow gray outdoors)
+@"🌩️".(yellow gray outdoors)
+@"❄️".(white blue outdoors)
+@"🌈".(outdoors red orange yellow green blue purple)
+@"🌫️".(gray outdoors)
+
+@"⚽".(ballGame white black)
+@"🏀".(ballGame orange)
+@"🎾".(ballGame yellow green)
+@"🏐".(ballGame white)
+@"🏈".(ballGame brown)
+@"🏒".(winterSport)
+@"🏊".(watersport indoors outdoors)
+@"🛹".(boardSport outdoors)
+
+@"🚗".(road personalTransport red)
+@"🚲".(road personalTransport)
+@"🚌".(road publicTransit yellow)
+@"🚆".(rail publicTransit)
+@"✈️".(air publicTransit)
+@"🚁".(air)
+@"⛵".(water watersport)
+@"🚢".(water)
+
+@"🎸".(stringInstrument)
+@"🎹".(keyboardInstrument black white)
+@"🥁".(percussionInstrument)
+@"🎻".(stringInstrument brown)
+@"🎺".(brassInstrument yellow)
+@"🎷".(woodwindInstrument yellow)
+@"🪈".(woodwindInstrument)

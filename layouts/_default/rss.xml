@@ -25,6 +25,11 @@
     {{- range $pages }}
     {{- /* Escape HTML for XML safety; avoids CDATA issues while keeping full content. */ -}}
     {{- $raw := .Content | htmlEscape -}}
+      {{- if .Params.interactive -}}
+        {{- /* Feed readers get the full prose and the static fallbacks. */ -}}
+        {{- $body := .Content | replaceRE "(?s)<section data-interactive>.*?<noscript>(.*?)</noscript>.*?</section>" "<p>$1</p>" -}}
+        {{- $raw = printf "<p><a href=\"%s\">Open the interactive article</a></p>%s" .Permalink $body -}}
+      {{- end -}}
     <item>
       <title>{{ .Title }}</title>
       <link>{{ .Permalink }}</link>
