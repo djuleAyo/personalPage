@@ -29,6 +29,9 @@
         {{- /* Feed readers get the full prose and the static fallbacks. */ -}}
         {{- $body := .Content | replaceRE "(?s)<section data-interactive>.*?<noscript>(.*?)</noscript>.*?</section>" "<p>$1</p>" -}}
         {{- $raw = printf "<p><a href=\"%s\">Open the interactive article</a></p>%s" .Permalink $body -}}
+      {{- else if .Params.rssHTML -}}
+        {{- /* The XML template already escapes the article HTML. */ -}}
+        {{- $raw = printf "%s" .Content -}}
       {{- end -}}
     <item>
       <title>{{ .Title }}</title>

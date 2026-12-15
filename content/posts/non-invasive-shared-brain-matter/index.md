@@ -3,112 +3,126 @@ draft = false
 date = 2026-12-15T20:00:00+01:00
 title = "Non-invasive shared brain matter"
 slug = "non-invasive-shared-brain-matter"
-description = "What happens when a machine spends years learning its way around the things you remember, and you learn your way around the things it knows?"
-summary = "For years I’ve been hearing about the read/write interface we’re going to have once we put a chip in the brain. Meanwhile, somebody has had considerable success programming my thumb."
+description = "I want more brain. I think I can have some without opening my skull. The prospect thrills me, and for precisely the same reason it scares the hell out of me."
+summary = "I want more brain. I think a machine could spend all night extending the reach of a single word I already know."
+rssHTML = true
 tags = ["memory", "language", "interaction design"]
-interactive = true
 +++
 
-It pains me to admit that after a long enough scrolling session, my thumb itches to swipe when somebody in front of me is talking too slowly.
+**I want more brain.**
 
-I wish I were speaking figuratively about the thumb.
+And after years of listening to announcements of literal chips being implanted into human brains, I am increasingly convinced that a significant portion of what I want can be achieved without opening my skull.
 
-For years I’ve been hearing about the read/write interface we’re going to have once we put a chip in the brain. Meanwhile, somebody has had considerable success programming my thumb.
+It pains me to admit that after particularly lengthy scrolling sessions, my thumb occasionally itches to swipe when somebody is talking too slowly.
 
-Do me a small favour. Imagine you’ve spent the afternoon fixing a software build. You announce triumphantly that it works. Ten seconds later a colleague sends you a screenshot of the same bloody error.
+It thrills me, on the other hand, to recall the peculiar itching and tingling sensation somewhere in my head after long sessions of orchestrating AI agents.
 
-How do you reply?
+I have absolutely no idea what the tingling is.
 
-{{< reply >}}
+I do find my radically different reactions to these two experiences rather amusing. Especially considering how much of my remaining life I’m prepared to dedicate to increasing the bandwidth of the very interface whose existence I find disturbing.
 
-Thank you. We’ll come back to that.
+## Read and write
 
-## Which way is north?
+Allow me to demonstrate a rather peculiar property of this interface.
 
-Some [astronauts returning to Earth](https://ntrs.nasa.gov/citations/20040201527) have had the sensation of turning while trying to walk in a straight line. I’m interested in the interval during which the astronaut is back on Earth and some part of him is still in orbit.
+**Mother.**
 
-You can do something rather lovely in the other direction, right here on Earth.
+How much information have I just transmitted to you?
 
-Give a person a belt that vibrates on the side of the waist facing magnetic north. When they turn, move the vibration. Do this faithfully for weeks. In a [seven-week experiment with such a belt](https://pmc.ncbi.nlm.nih.gov/articles/PMC4154453/), some wearers described a change in what they felt. They started out feeling a vibration against the skin. In time they described a sense of direction out in the world.
+Six letters.
 
-Think how little the belt had to say. Think how often it had to be there to say it.
+How much information have I potentially made accessible to your consciousness?
 
-I wonder what else I could grow accustomed to having a sense of.
+I don’t even know her name.
 
-## The summer he broke his arm
+Perhaps you heard a voice. Had I been given the task of reproducing that voice for you, I’d have been in considerable trouble. Somewhere along the way you did an enormous amount of work on my behalf.
 
-Suppose I’m looking for an old photograph. All I can remember is my grandmother’s kitchen.
+I find it beautiful that we call the first language we acquire our *mother tongue*. Try to imagine the circumstances under which you learnt the meaning of some of your first words. The urgency with which you wanted something. The joy of succeeding in making yourself understood. The sheer emotional load of the feedback.
 
-Looking through pictures of the kitchen, I notice my brother wearing a plaster cast. Of course. That was the summer he broke his arm.
+And here I am, decades later, with access to some of the consequences of that education, from God knows how far away, at the expense of six keystrokes.
 
-I keep the summer and let go of the kitchen.
+I would very much like to have access to a machine on similarly favourable terms.
 
-There’s the photograph. It was taken outside.
+## How much brain can I use?
 
-The one detail I could have given a search engine was wrong. It was a perfectly good description of a *different* photograph.
+I can already put enough artificial intelligence to work on a project of my own to become, in a surprisingly short period of time, one of the least informed participants in it.
 
-Now imagine I’m wearing glasses. As I recognise the cast, I say, “That’s the summer he broke his arm.” The machine knows which photograph I’m looking at. It has the date. Between the two of us we’ve just given a stretch of time a name.
+By the time I’ve read what everybody did, understood the implications and related them to everything else I’m doing, I’m tired. And the bastards are ready for another round.
 
-While I’m asleep, an agent goes through the family archive, looking for things recorded that summer. Among them is an hour of audio with a date for a filename.
+I have considerably more intelligence at my disposal than I can integrate into my thinking.
 
-The next day I ask for the summer he broke his arm. Alongside the pictures there’s a recording. Halfway through it, somebody in the kitchen starts singing.
+So here is what I want for my trouble.
 
-I know that voice.
+**I want a machine to be able to spend eight hours while I sleep extending the reach of a single word I already know.**
 
-“That’s Grandma.”
+For this to be of much use to me, I have to be able to reach the things it discovered without knowing that it discovered them. Otherwise I first have to read the bloody report.
 
-Months later I ask to hear Grandma sing. By then I’ve quite forgotten about the broken arm.
+That imposes a curious requirement on search.
 
-I could have spent years occasionally thinking about my grandmother without once thinking to search a hard drive for that particular sequence of digits. The machine could have gone through a lifetime of recordings without knowing what I meant by *Grandma*.
+I have to be able to find something before I know what I’m looking for.
 
-**Each of us has made something accessible to the other.** And the next time either of us learns something about her, there’s already somewhere to put it.
+## One association will do
 
-That’s what I mean by *shared brain matter*.
+Suppose all I can recall is a voice.
 
-## What a word buys you
+I can recognise it in a recording. Having recognised it, I can tell the machine whose voice it is. Now it can show me what else it has associated with that person. Among those things I recognise a place. I’m suddenly very interested in what happened there, including on occasions when that person was absent.
 
-Consider how much work we got out of the word *summer*. To me it meant a hot kitchen and a boy with an itchy arm. To a program it could be a pair of dates against which it could check a million files. We could disagree spectacularly about what a summer feels like and still work on the same summer.
+I can let go of the person. I can let go of the voice.
 
-Language has allowed human beings to do this with one another for a very long time. My grandmother could tell me a story about her childhood and I could pass it on to someone born after she died. There’s a fair chance some of the pleasure or grief would make the trip as well.
+By now I’m pursuing a thought I didn’t have when I started.
 
-What interests me about machines acquiring a working command of language is what they could do in the intervals between our conversations.
+This is a blind spot I keep encountering even in quite elaborate AI systems that search by meaning. I want to see enough of the structure of what remains after each step for the observation itself to suggest the next step.
 
-I can spend an evening orchestrating coding agents and half the following morning trying to reconstruct what I was thinking when I set them off.
+If you’d like to [try it for yourself](/posts/how-to-keep-a-question/), a handful of smiling faces will do.
 
-I’d like to come back to the thought I went to bed with and find that I can reach further from it. A machine could spend eight hours extending the reach of a word I already know.
+What excites me is that we can give this process a precise mathematical structure. Take a collection of objects and the properties they share. From any group of objects a machine can determine which properties they have in common. From those properties it can determine which other objects satisfy them. Given the same facts, it can do this deterministically, in either direction.
 
-## What gets written back
+Where I see a familiar face, a program can have a persistent reference to a person. Where I recognise an occasion, it can have a set of people, a place and an interval of time. I can arrive at that occasion through any one of those associations. A program can pick up the very occasion I’m looking at and go to work on it.
 
-The glasses matter to me because of timing. I have a second or two in which I recognise a voice, remember who was in the room and feel something about it. If I have to go home, find the file, open a form and enter a description, good luck.
+And here’s the part I’ve been after for years.
 
-Now imagine the traffic in the other direction. Every time I look at my brother, the machine has that same second or two.
+**The machine can attach the results of its work to the very structure through which I arrived at the thought that put it to work.**
 
-The belt has the considerable advantage that we can check which way north is.
+Suppose I ask it to go through the recordings of that occasion and work out who else was there. During the night it finds a second voice we both know.
 
-What should come to mind when I look at my brother?
+Tomorrow I go looking for something to do with the second person. There, among the things I expected to find, is an occasion I had no idea the two of them had attended together.
 
-The summer he broke his arm? An argument we had last week? Play me five seconds of either, with the sound on, and you’ve had quite a say in the matter. [Emotion can strengthen the memory of one detail at the expense of another.](https://pubmed.ncbi.nlm.nih.gov/24311478/)
+I get to contribute a lifetime of meaning to a structure a machine can operate on. The machine gets to expand that structure at a rate I couldn’t hope to match. And I can use the same faculty of recall I’ve had all my life to find my way around the growing volume of it.
 
-I could own every photograph, every recording, every byte of it. Somebody else could own the associations, decide which ones to show me, and spend years rehearsing them with me.
+That is what I mean by *shared brain matter*.
 
-I’d like to be able to inspect those associations, correct them and take them with me. And I’d like a very easy way to turn the whole thing off.
+## Now make it fast
 
-One last thing.
+There is a considerable difference between what I can do with a system if I sit down and operate it, and what I might become capable of if it participates in practically every waking hour of my life.
 
-{{< reply "return" >}}
+Some [astronauts returning to Earth](https://ntrs.nasa.gov/citations/20040201527) have experienced the sensation of turning while attempting to walk in a straight line. I’m fascinated by that interval during which the astronaut is back on Earth and some part of him is still in orbit.
 
-Did the failed build come to mind?
+What sort of environment would I have to live in for a while to acquire an equally persistent expectation of having access to more brain?
 
-I can make this page forget which face you picked. I have considerably less control over when you forget what it meant.
+I think we’re getting dangerously close to being able to construct it.
 
-We’ve known each other for a few minutes and I’ve had one go at it.
+Imagine wearing a pair of glasses through which a machine can follow much of what you see and hear. It has access to years of context. It can intervene in what you see and hear, and it’s quick enough to do so while the association that prompted the intervention is still alive.
 
-Now give me ten years, both your eyes, both your ears, and a pretty good idea of what makes you laugh.
+There’s a second or two in which I recognise that voice, remember who was in the room and feel something about it. I want the machine there, *then*. By the time I’ve found the file and opened a form to describe it, good luck.
 
-Non-invasive.
+I get quite excited thinking about what I could teach such a system in a year.
+
+Then I try to imagine what it could teach me.
+
+## Mother.
+
+The first time I wrote that word I had to leave practically everything to you.
+
+Now give me access to your family archive. Give me a choice of which five seconds of her voice you’ll hear. Let me choose the occasion on which you’ll hear it. Let me observe your reaction and improve my choice over time.
+
+Consider the [emotional contribution to what we remember](https://pubmed.ncbi.nlm.nih.gov/24311478/). Consider how much of your life I could spend rehearsing a particular association with you, even if you owned every single byte of the original material.
+
+How long before my intervention becomes unnecessary?
+
+My thumb itches even when the phone is nowhere near my hand.
+
+And I’m working as hard as I can to get this thing built.
+
+Scary.
 
 God help us.
-
----
-
-*There’s a [working example of the search](/posts/how-to-keep-a-question/) if you’d like to try starting with the wrong clue.*
